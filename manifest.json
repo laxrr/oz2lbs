@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "oz2lbs",
+  "version": "1.0.0",
+  "description": "Convert ounces to pounds with exact decimal precision.",
+  "action": {
+    "default_title": "oz2lbs",
+    "default_popup": "popup.html"
+  }
+}
