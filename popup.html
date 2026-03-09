@@ -11,9 +11,12 @@
     <h1>oz2lbs</h1>
     <label for="ounces">Ounces (oz)</label>
     <input id="ounces" type="text" inputmode="decimal" placeholder="e.g. 12.5" autofocus />
-    <button id="convert" type="button">Convert</button>
     <p id="result" aria-live="polite"></p>
     <p id="error" role="alert" aria-live="assertive"></p>
+    <section aria-live="polite" class="history">
+      <h2>Last 3 conversions</h2>
+      <ul id="history"></ul>
+    </section>
   </main>
   <script src="popup.js"></script>
 </body>

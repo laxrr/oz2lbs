@@ -34,23 +34,6 @@ input {
   font-size: 14px;
 }
 
-button {
-  width: 100%;
-  margin-top: 10px;
-  padding: 10px;
-  border: 0;
-  border-radius: 8px;
-  background: #0f766e;
-  color: #ffffff;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #0b5d57;
-}
-
 #result,
 #error {
   min-height: 20px;
@@ -65,4 +48,34 @@ button:hover {
 
 #error {
   color: #b91c1c;
+}
+
+.history {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.history h2 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+#history {
+  margin: 0;
+  padding-left: 18px;
+  color: #1f2937;
+  font-size: 13px;
+}
+
+#history li + li {
+  margin-top: 4px;
+}
+
+#history .empty {
+  list-style: none;
+  margin-left: -18px;
+  color: #6b7280;
 }
